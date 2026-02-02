@@ -1,0 +1,107 @@
+# ⚡ TETRIS - Quick Reference Card
+
+## 🚀 RUN THE GAME (Pick ONE method)
+
+### Method A: Windows (Easiest)
+```
+1. Open: C:\tetris folder
+2. Double-click: run-game.bat
+3. Browser opens automatically at: http://localhost:3000/
+```
+
+### Method B: Command Line (All Systems)
+```
+1. Open terminal/command prompt
+2. cd c:\tetris
+3. npm install
+4. npm run dev
+5. Open: http://localhost:3000/
+```
+
+### Method C: PowerShell
+```
+1. Right-click run-game.ps1
+2. Click "Run with PowerShell"
+3. Open: http://localhost:3000/
+```
+
+---
+
+## 🎮 HOW TO PLAY
+
+### Desktop Keyboard:
+| Key | Action |
+|-----|--------|
+| ← → | Move |
+| ↑ | Rotate |
+| ↓ | Drop |
+| SPACE | Hard Drop |
+| Z/C | Hold |
+| ENTER | Restart |
+
+### Mobile (Touch Buttons or Swipe):
+```
+Buttons:          Swipes:
+← LEFT            ← / → Move
+→ RIGHT           ↑ Rotate
+↻ ROTATE          ↓ Drop
+⬇ DROP
+⏸ HOLD
+```
+
+---
+
+## 📊 SCORING
+
+| Lines | Points |
+|-------|--------|
+| 1 | 40 × Level |
+| 2 | 100 × Level |
+| 3 | 300 × Level |
+| 4 (Tetris) | 1200 × Level |
+
+**Level increases every 10 lines!**
+
+---
+
+## 🎯 GAME LAYOUT
+
+```
+    HOLD          GAME BOARD        SCORE
+     Box              300x600       LEVEL
+                                    LINES
+                                    NEXT Box
+```
+
+---
+
+## ⚠️ QUICK FIXES
+
+| Problem | Solution |
+|---------|----------|
+| Node.js error | Install from nodejs.org |
+| npm install fails | Delete node_modules, try again |
+| Port 3000 taken | Close other apps, restart terminal |
+| Game won't load | Refresh browser (Ctrl+R) |
+| No keyboard input | Click on game board first |
+
+---
+
+## 🛑 STOP PLAYING
+
+**Press:** `Ctrl+C` in the terminal
+
+---
+
+## 📚 FULL GUIDES
+
+- `HOW_TO_RUN.md` - Detailed setup guide
+- `QUICK_START.md` - Comprehensive tutorial
+- `MOBILE_CONTROLS.md` - All controls explained
+- `README.md` - Project information
+
+---
+
+## 🎉 You're All Set!
+
+Run the game and enjoy! Good luck! 🕹️

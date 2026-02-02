@@ -1,0 +1,207 @@
+╔════════════════════════════════════════════════════════════════╗
+║                    TETRIS GAME - RUN GUIDE                     ║
+║                      (5 Minute Setup)                           ║
+╚════════════════════════════════════════════════════════════════╝
+
+┌────────────────────────────────────────────────────────────────┐
+│ STEP 1: OPEN FOLDER                                            │
+├────────────────────────────────────────────────────────────────┤
+│                                                                │
+│  File Explorer → C:\tetris                                    │
+│                                                                │
+│  You should see these files:                                  │
+│    ✓ index.html                                              │
+│    ✓ package.json                                            │
+│    ✓ run-game.bat          ← Windows users: DOUBLE-CLICK THIS│
+│    ✓ run-game.ps1          ← PowerShell users: RUN THIS       │
+│    ✓ src/ (folder)                                           │
+│                                                                │
+└────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────┐
+│ STEP 2: RUN THE GAME                                           │
+├────────────────────────────────────────────────────────────────┤
+│                                                                │
+│  OPTION A: Double-click run-game.bat                         │
+│  ──────────────────────────────────────                      │
+│    • Command window appears                                  │
+│    • Automatically installs dependencies                     │
+│    • Automatically starts server                             │
+│    • Wait for "ready" message                                │
+│                                                              │
+│  OPTION B: Open Command Prompt / Terminal                   │
+│  ───────────────────────────────────────                    │
+│    cd c:\tetris                                             │
+│    npm install        (first time only)                     │
+│    npm run dev        (start server)                        │
+│                                                              │
+│  OPTION C: Right-click run-game.ps1 → Run with PowerShell   │
+│  ─────────────────────────────────────────────────────────  │
+│    • PowerShell window appears                              │
+│    • Same as Option A but in PowerShell                     │
+│                                                              │
+└────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────┐
+│ STEP 3: OPEN BROWSER                                           │
+├────────────────────────────────────────────────────────────────┤
+│                                                                │
+│  You will see in terminal:                                   │
+│                                                              │
+│    ➜  Local:   http://localhost:3000/                       │
+│                                                              │
+│  Copy this URL or type it in your browser:                  │
+│                                                              │
+│  http://localhost:3000/                                    │
+│                                                              │
+│  Press ENTER                                                │
+│                                                              │
+│  🎉 Game loads!                                             │
+│                                                              │
+└────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────┐
+│ STEP 4: PLAY!                                                  │
+├────────────────────────────────────────────────────────────────┤
+│                                                                │
+│  When game loads you'll see:                                 │
+│                                                              │
+│        ┌─────────────────────┐                              │
+│        │       TETRIS        │                              │
+│        └─────────────────────┘                              │
+│                                                              │
+│    HOLD │                     │ Score: 0                    │
+│    ┌──┐ │                     │ Level: 1                    │
+│    │  │ │   GAME BOARD        │ Lines: 0                    │
+│    │  │ │   (10 columns)      │                             │
+│    │  │ │   (20 rows)         │ NEXT                        │
+│    │  │ │                     │ ┌──┐                        │
+│    │  │ │                     │ │  │                        │
+│    └──┘ │                     │ └──┘                        │
+│        │                     │                             │
+│        └─────────────────────┘                              │
+│                                                              │
+│    [← LEFT] [RIGHT →]                                       │
+│    [↻ ROTATE] [⬇ DROP]                                      │
+│    [⬇ HARD DROP] [⏸ HOLD]                                   │
+│    [↻ RESTART]                                              │
+│                                                              │
+│  Use KEYBOARD (desktop) or BUTTONS (mobile)                │
+│                                                              │
+│  Goal: Complete horizontal lines to earn points            │
+│                                                              │
+└────────────────────────────────────────────────────────────────┘
+
+╔════════════════════════════════════════════════════════════════╗
+║                        CONTROLS REFERENCE                      ║
+╠════════════════════════════════════════════════════════════════╣
+║                                                                ║
+║  DESKTOP (Keyboard):                                          ║
+║  ─────────────────                                            ║
+║    ← / →  = Move left/right                                  ║
+║    ↑      = Rotate                                           ║
+║    ↓      = Drop                                             ║
+║    SPACE  = Hard drop                                        ║
+║    Z or C = Hold piece                                       ║
+║    ENTER  = Restart                                          ║
+║                                                                ║
+║  MOBILE (Touch Buttons):                                      ║
+║  ──────────────────────                                       ║
+║    ← LEFT          = Move left                               ║
+║    RIGHT →         = Move right                              ║
+║    ↻ ROTATE        = Rotate piece                            ║
+║    ⬇ DROP          = Soft drop                               ║
+║    ⬇ HARD DROP     = Hard drop                               ║
+║    ⏸ HOLD          = Hold piece                              ║
+║    ↻ RESTART       = Restart game                            ║
+║                                                                ║
+║  MOBILE (Swipe Gestures):                                     ║
+║  ──────────────────────                                       ║
+║    Swipe ← / →  = Move                                       ║
+║    Swipe ↑      = Rotate                                     ║
+║    Swipe ↓      = Drop                                       ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+╔════════════════════════════════════════════════════════════════╗
+║                        SCORING SYSTEM                          ║
+╠════════════════════════════════════════════════════════════════╣
+║                                                                ║
+║  Lines Cleared    Points             Level Bonus             ║
+║  ──────────────   ──────────────────  ────────────────────   ║
+║  1 Line           40 × Current Level  Level up every 10       ║
+║  2 Lines          100 × Current Level lines                   ║
+║  3 Lines          300 × Current Level Game gets faster        ║
+║  4 Lines (Tetris) 1200 × Current Level with each level        ║
+║                                                                ║
+║  Example at Level 5:                                          ║
+║    1 Line = 40 × 5 = 200 points                              ║
+║    4 Lines = 1200 × 5 = 6000 points                          ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+╔════════════════════════════════════════════════════════════════╗
+║                      QUICK TROUBLESHOOTING                     ║
+╠════════════════════════════════════════════════════════════════╣
+║                                                                ║
+║  Problem: "Node is not installed"                            ║
+║  Fix:     Go to https://nodejs.org/ and install              ║
+║                                                                ║
+║  Problem: Game won't load in browser                         ║
+║  Fix:     • Refresh page (Ctrl+R)                            ║
+║           • Try different browser                            ║
+║           • Check URL: http://localhost:3000/                ║
+║                                                                ║
+║  Problem: Keyboard doesn't work                              ║
+║  Fix:     • Click on game board                              ║
+║           • Use buttons instead                              ║
+║           • Refresh page                                     ║
+║                                                                ║
+║  Problem: "Port 3000 already in use"                         ║
+║  Fix:     • Close other applications                         ║
+║           • Stop previous npm run dev                        ║
+║           • Use new terminal window                          ║
+║                                                                ║
+║  Problem: npm install fails                                  ║
+║  Fix:     • Delete node_modules folder                       ║
+║           • Run: npm install again                           ║
+║           • Restart computer                                 ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+╔════════════════════════════════════════════════════════════════╗
+║                    STOPPING THE GAME                           ║
+╠════════════════════════════════════════════════════════════════╣
+║                                                                ║
+║  In the terminal/command prompt:                             ║
+║                                                                ║
+║  Press: Ctrl + C  (or Cmd + C on Mac)                        ║
+║                                                                ║
+║  You'll see:                                                  ║
+║  "Terminate batch job (Y/N)?"                                ║
+║                                                                ║
+║  Type: Y                                                      ║
+║  Press: Enter                                                 ║
+║                                                                ║
+║  Terminal returns to normal - game is stopped                ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+╔════════════════════════════════════════════════════════════════╗
+║                      YOU'RE ALL SET!                           ║
+║                                                                ║
+║  ✓ You know how to run the game                              ║
+║  ✓ You know the controls                                     ║
+║  ✓ You can troubleshoot issues                               ║
+║                                                                ║
+║            🎮 Now Go Play and Have Fun! 🎮                     ║
+║                                                                ║
+║  High Score: ________  Your Best Score: ________              ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+For more detailed help, see:
+  • QUICK_START.md (comprehensive tutorial)
+  • HOW_TO_RUN.md (step-by-step guide)
+  • QUICK_REFERENCE.txt (quick lookup)
+  • COMPLETE_GUIDE.md (all information)

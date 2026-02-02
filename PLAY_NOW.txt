@@ -1,0 +1,108 @@
+# ⚡ INSTANT PLAY - RIGHT NOW! (2 Minutes)
+
+## 🎯 DO THIS RIGHT NOW (Pick One)
+
+### Option A: Windows Users (EASIEST)
+```
+1. Go to: C:\tetris folder
+2. Find: run-game.bat file
+3. Double-click it
+4. Wait 10 seconds
+5. Browser opens automatically
+6. PLAY!
+```
+
+### Option B: Command Prompt/Terminal
+```
+1. Open terminal
+2. Type: cd c:\tetris
+3. Type: npm install
+4. Type: npm run dev
+5. Open: http://localhost:3000/
+6. PLAY!
+```
+
+### Option C: Quick Command (if npm install done before)
+```
+1. Open terminal
+2. Type: cd c:\tetris
+3. Type: npm run dev
+4. Open: http://localhost:3000/
+5. PLAY!
+```
+
+---
+
+## 🎮 WHEN GAME LOADS
+
+You'll see:
+```
+        TETRIS
+    ┌─────────────┐
+    │ HOLD │MAIN │NEXT │
+    │      │BOARD│     │
+    │      │     │     │
+    └─────────────┘
+    [BUTTONS BELOW]
+```
+
+---
+
+## ⌨️ KEYBOARD (Desktop)
+```
+← → = Move
+↑ = Rotate
+↓ = Drop
+SPACE = Hard Drop
+Z = Hold
+ENTER = Restart
+```
+
+---
+
+## 📱 BUTTONS (Mobile)
+```
+← LEFT
+RIGHT →
+↻ ROTATE
+⬇ DROP
+⬇ HARD DROP
+⏸ HOLD
+↻ RESTART
+```
+
+---
+
+## 🎯 GAME GOAL
+```
+Complete horizontal lines
+Don't let blocks reach top
+Get HIGH SCORE!
+```
+
+---
+
+## ✨ FEATURES
+- ✅ Beautiful modern design
+- ✅ Works on phone/tablet
+- ✅ Keyboard controls
+- ✅ Touch buttons
+- ✅ Swipe gestures
+- ✅ Hold piece feature
+- ✅ Next preview
+- ✅ Score tracking
+
+---
+
+## 🛑 STOP PLAYING
+Press: **Ctrl+C** in terminal
+
+---
+
+## 📚 NEED HELP?
+Read: **START_HERE.md** or **QUICK_REFERENCE.txt**
+
+---
+
+## 🎉 THAT'S IT!
+You're ready to play! Go have fun! 🕹️
